@@ -4,6 +4,12 @@ InsightFlow is a retail analytics project that uses Python, PostgreSQL,
 and Tableau to explore historical transactions from the UCI Online
 Retail dataset.
 
+## Live application
+
+Try InsightFlow: [Open the live app](https://insightflow-vktuv5qznvg8jczkeyexuv.streamlit.app/)
+
+Explore the sample retail dataset, filter purchases by country and date, or upload a compatible retail CSV file for analysis.
+
 ## Project objectives
 
 - Examine data quality and prepare transaction data for analysis.
